@@ -1,0 +1,14 @@
+D:\desktop\Lab\TmsCore\bin\Debug\net10.0\TmsCore.exe
+D:\desktop\Lab\TmsCore\bin\Debug\net10.0\TmsCore.deps.json
+D:\desktop\Lab\TmsCore\bin\Debug\net10.0\TmsCore.runtimeconfig.json
+D:\desktop\Lab\TmsCore\bin\Debug\net10.0\TmsCore.dll
+D:\desktop\Lab\TmsCore\bin\Debug\net10.0\TmsCore.pdb
+D:\desktop\Lab\TmsCore\obj\Debug\net10.0\TmsCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\desktop\Lab\TmsCore\obj\Debug\net10.0\TmsCore.AssemblyInfoInputs.cache
+D:\desktop\Lab\TmsCore\obj\Debug\net10.0\TmsCore.AssemblyInfo.cs
+D:\desktop\Lab\TmsCore\obj\Debug\net10.0\TmsCore.csproj.CoreCompileInputs.cache
+D:\desktop\Lab\TmsCore\obj\Debug\net10.0\TmsCore.dll
+D:\desktop\Lab\TmsCore\obj\Debug\net10.0\refint\TmsCore.dll
+D:\desktop\Lab\TmsCore\obj\Debug\net10.0\TmsCore.pdb
+D:\desktop\Lab\TmsCore\obj\Debug\net10.0\TmsCore.genruntimeconfig.cache
+D:\desktop\Lab\TmsCore\obj\Debug\net10.0\ref\TmsCore.dll
